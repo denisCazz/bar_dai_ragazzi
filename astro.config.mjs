@@ -2,7 +2,7 @@
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 
-const site = 'https://garavella7.bitora.it';
+const site = 'https://garavella7.it';
 const gestionale =
   process.env.PUBLIC_GESTIONALE_URL || 'http://localhost:3000';
 
@@ -37,7 +37,6 @@ export default defineConfig({
         } else {
           item.priority = 0.8;
         }
-        item.lastmod = new Date().toISOString();
         return item;
       },
     }),

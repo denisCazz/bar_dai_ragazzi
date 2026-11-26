@@ -13,7 +13,7 @@ npm run dev
 
 Il `Dockerfile` costruisce il sito statico con Node 22 Alpine e lo serve con Nginx sulla porta **80**.
 
-Domini attuali: sito `garavella7.bitora.it`, gestionale `gestionalegaravella7.bitora.it`.
+Domini attuali: sito `garavella7.it`, gestionale `gestionalegaravella7.bitora.it`.
 
 In Coolify, variabile di build:
 

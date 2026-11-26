@@ -6,7 +6,7 @@ export const site = {
     'Colazioni, pranzi, pizze e aperitivi in Piazza Garavella a Carmagnola.',
   description:
     'Bar Garavella 7 a Carmagnola: colazioni, tavola calda, pizze, panini, hamburger e aperitivi. Tutti i venerdì aperitivo a buffet, dal giovedì alla domenica (escluso il venerdì) aperitivo con tagliere. Piazza Garavella, 7.',
-  url: 'https://garavella7.bitora.it',
+  url: 'https://garavella7.it',
   lang: 'it',
   locale: 'it_IT',
   telephone: '+390110860110',
